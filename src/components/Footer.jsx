@@ -95,13 +95,13 @@ export function Footer() {
                     </button>
 
                     {status === 'error' && (
-                        <p className="font-sans text-sm text-red-400">
+                        <p className="font-sans text-base text-red-400">
                             Something went wrong. Please try again or call us directly.
                         </p>
                     )}
 
                     <div className="flex flex-col items-center text-center mt-6">
-                        <p className="font-sans text-sm text-ivory/50">
+                        <p className="font-sans text-base text-ivory/50">
                             We hate spam too.
                             <br /><br />
                             Your information is used only to contact you regarding your enquiry.
@@ -123,12 +123,12 @@ export function Footer() {
                         </span>
                     </div>
 
-                    <p className="font-sans text-[10px] text-ivory/30">
+                    <p className="font-sans text-[15px] text-ivory/30">
                         &copy; {new Date().getFullYear()} Persiana Carpets. All rights reserved.
                     </p>
 
-                    <p className="font-sans text-[10px] text-ivory/30">
-                        Designed by Write Good Code.
+                    <p className="font-sans text-[15px] text-ivory/30">
+                        Designed by Write Good Code
                     </p>
                 </div>
 

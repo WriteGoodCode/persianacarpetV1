@@ -224,9 +224,9 @@ export function RugShowcase() {
                             <div className="absolute bottom-6 left-6 md:bottom-12 md:left-12 z-20 bg-white/80 backdrop-blur-[40px] backdrop-saturate-200 border border-white/40 text-obsidian p-4 md:p-6 rounded-[1rem] shadow-xl max-w-[220px] md:max-w-[280px] flex flex-col gap-3 pointer-events-auto cursor-default" onClick={(e) => e.stopPropagation()}>
                                 <div>
                                     <h3 className="font-serif italic text-xl md:text-2xl font-semibold mb-1">{rug.origin}</h3>
-                                    <p className="font-mono text-[10.5px] uppercase tracking-widest text-obsidian/70 font-semibold">{rug.year}</p>
+                                    <p className="font-mono text-xs md:text-[10.5px] uppercase tracking-widest text-obsidian/70 font-semibold">{rug.year}</p>
                                 </div>
-                                <p className="font-sans text-xs font-medium leading-relaxed text-obsidian/90 mt-1">
+                                <p className="font-sans text-sm md:text-xs font-medium leading-relaxed text-obsidian/90 mt-1">
                                     {rug.desc}
                                 </p>
                                 <div className="mt-3 pt-3 border-t border-obsidian/15 flex items-center justify-between">

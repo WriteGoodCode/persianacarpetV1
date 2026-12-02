@@ -40,11 +40,11 @@ export function Hero() {
             {/* Content */}
             <div className="relative z-10 w-full max-w-4xl flex flex-col items-start gap-4 md:gap-6">
                 <div className="flex flex-col gap-1 md:gap-2">
-                    <h1 className="fade-up font-sans font-medium tracking-widest text-champagne uppercase text-[10px] md:text-sm drop-shadow-md">
+                    <h1 className="fade-up font-sans font-bold tracking-widest text-champagne uppercase text-sm md:text-sm drop-shadow-md">
                         Persian Carpets and Rugs
                     </h1>
 
-                    <h2 className="fade-up font-serif italic text-4xl md:text-6xl lg:text-[5rem] leading-[1.05] text-ivory tracking-tight text-balance shadow-black drop-shadow-lg">
+                    <h2 className="fade-up font-serif italic font-bold text-5xl md:text-6xl lg:text-[5rem] leading-[1.05] text-ivory tracking-tight text-balance shadow-black drop-shadow-lg">
                         Pieces commercial carpet dealers never see.
                     </h2>
                 </div>
@@ -53,7 +53,7 @@ export function Hero() {
                     Handmade Persian Rugs selected for mastery, not turnover.
                 </h2>
 
-                <div className="fade-up mt-2 flex flex-col md:flex-row gap-4 md:gap-8 max-w-lg mb-6 text-sm font-sans tracking-wide text-ivory/80">
+                <div className="fade-up mt-2 flex flex-col md:flex-row gap-4 md:gap-8 max-w-lg mb-6 text-base font-sans tracking-wide text-ivory/80">
                     <div className="flex items-center gap-2 drop-shadow-md">
                         <div className="w-5 h-5 flex items-center justify-center rounded-full bg-champagne text-obsidian">
                             <Check className="w-3.5 h-3.5 stroke-[3px]" />
@@ -75,7 +75,7 @@ export function Hero() {
                     >
                         Call: 07905 350666
                     </a>
-                    <p className="font-sans text-ivory/60 text-sm tracking-wide md:ml-4 fade-up">
+                    <p className="font-sans text-ivory/60 text-base tracking-wide md:ml-4 fade-up">
                         Call to arrange a viewing
                     </p>
                 </div>
